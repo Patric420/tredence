@@ -1,0 +1,17 @@
+# Python Virtual Environments
+venv/
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+
+# Project Case Study & extraction artifacts
+*.pdf
+pdf_content.txt
+
+# Generated images
+*.png
+
+# Extraction scripts
+extract.py
